@@ -4,23 +4,23 @@
 ```
 .
 ├── bower_components
-├── **bower.json**
+├── bower.json
 ├── css
 ├── dependency
 ├── dev
 ├── documentation
 ├── fonts
-├── ****Gruntfile**.js**
+├── Gruntfile.js
 ├── html
 ├── images
-├── **index.html**
+├── index.html
 ├── js
 ├── META-INF
 ├── min
 ├── mx
 ├── node_modules
-├── **package.json**
-├── **README.md**
+├── package.json
+├── README.md
 ├── reports
 ├── saxs
 ├── templates
@@ -42,7 +42,23 @@ For more information about such files go to the respective project pages (bower,
 
 ### Applications (tecnhiques)
 
-EXI supports different techniques but the core is the same. In order to differentiate them there is a folder with a index.html   
+EXI supports different techniques but it shares the same core. Widgets that are specific to a technique are included in js/{technique}.
+
+For instance:
+```
+.
+├── core: contains the widgets that will be shared
+├── dust: dust helpers
+├── em: cryo EM widgets
+├── mx: MX UI
+├── saxs: BioSAXS UI
+├── templates: min of the templates
+├── test: test view for learning
+└── tracking: generic sample tracking
+```
+
+
+
 
 
 
