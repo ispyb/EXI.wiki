@@ -1,6 +1,6 @@
 # Import shipment from CSV data file
 
-EXI allows to fill in a shipment uploading a CSV file containing the parcels, containers and samples. 
+EXI allows to fill in a shipment uploading a CSV file. Such file should contain information about the sample, container, parcel and diffraction plan. Some parameters are mandatory and others will be optional.
 
 ## What is a CSV file?
 
@@ -15,3 +15,7 @@ If a column has no value then it is left empty. Example:
 ```
 myParcelName,myContainer,Unipuck,1,5HT3,sample1,,,,,,,,,,,,,,,,,
 ```
+
+## Why a CSV file and not a Excel file?
+
+CSV is a stardard format capable to be read for all different operating systems and it does not depend on any program.
