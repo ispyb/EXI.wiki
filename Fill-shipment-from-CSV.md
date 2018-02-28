@@ -32,3 +32,10 @@ CSV is a stardard format capable to be read for all different operating systems 
 | **sample acronym**  | mandatory | Name of the sample that should be unique within the shipment            |         |
 | Pin Barcode     | optional  |                                                                         |         |
 
+
+## Rules
+
+1. Parcel name can not be empty and has to be unique for this shipment
+2. Container name can not be empty and has to be unique for this shipment
+3. Container type is a controlled list of values (case sensitive): Unipuck or Spinepuck 
+4. Sample position has to be an integer and depends on container type. If container type is Unipuck then accepted values are between 1 and 16. In case of Spinepuck values should be in the range of 1 and 10.
