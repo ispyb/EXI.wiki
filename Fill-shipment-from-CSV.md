@@ -39,3 +39,5 @@ CSV is a stardard format capable to be read for all different operating systems 
 2. **Container name** can not be empty and has to be unique for this shipment
 3. **Container type** is a controlled list of values (case sensitive): Unipuck or Spinepuck 
 4. **Sample position** has to be an integer and depends on container type. If container type is Unipuck then accepted values are between 1 and 16. In case of Spinepuck values should be in the range of 1 and 10.
+5. **Protein** has to be in the list of proteins of your proposal (case sensitive)
+6. **Sample name** and the protein attached has to be unique for the **whole proposal**. That means that it will not be two sample names attached to the same protein
