@@ -26,7 +26,7 @@ CSV is a stardard format capable to be read for all different operating systems 
 |-----------------|-----------|-------------------------------------------------------------------------|---------|
 | **pacelName**       | mandatory | identifier of the parcel                                                |         |
 | **containerName**   | mandatory | identifier of the container                                             |         |
-| **type**            | mandatory | Controlled list: Unipuck, Spinepuck                                     |         |
+| **type**            | mandatory | Controlled list: Unipuck, SPINEpuck                                     |         |
 | **position**        | mandatory | sample position within the container                                    |         |
 | **protein acronym**| mandatory | Acronym of the protein. It should exist in ISPyB. It is case sensitive. |         |
 | **sample acronym**  | mandatory | Name of the sample that should be unique within the shipment            |         |
