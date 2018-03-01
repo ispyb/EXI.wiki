@@ -6,7 +6,7 @@ EXI allows to fill in a shipment uploading a CSV file. Such file should contain 
 
 A CSV file is a plain text format mainly used to store tabular data. CSV means Comma-Separated Values then each value is separated with a comma. Example:
 ```
-myParcelName,myContainer,Unipuck,1,5HT3,sample1,barcode,Default,P1,90,90,90,0,0,0,beam,1,111,11,1,P121,smiles,comments
+Dewar1,CA288,SPINEpuck,1,ACRO,xtal101,HX562B6A,P121,87,55.8,112.6,90,90.4,90,MXpressE,1.8, 2.2,50,2,4,98,1, P222,Cn1cnc2n(C)c(=O)n(C)c(=O)c12,2.5, Best looking sample
 ```
 
 This line describes a sample located in a parcel called 'myParcelName' that contains one container called 'myContainer' which type is Unipuck.
@@ -31,7 +31,7 @@ CSV is a stardard format capable to be read for all different operating systems 
 | **protein acronym**| mandatory | Acronym of the protein. It should exist in ISPyB (coming from the sample sheet declared in the user portal). It is case sensitive. | ACRO         |
 | **sample acronym**  | mandatory | Name of the sample that should be unique within the shipment      | xtal101     |
 | **Pin barcode**     | optional  | Barcode identifier                                                                    |  HX562B6A  | 
-| **SPG & cell**     | optional  |    If present, used for strategy calculation and autoprocessing. If a SPG is suspected but no unit cell associated is known, the Forced SPG parameter is more adequate to use                                                                      |         | 
+| **SPG & cell**     | optional  |    If present, used for strategy calculation and autoprocessing. If a SPG is suspected but no unit cell associated is known, the Forced SPG parameter is more adequate to use                                                                      |       P121,87,55.8,112.6,90,90.4,90  | 
 | **Experiment Type**     | optional  |   Controlled list: Default (no workflow), MXPressE, MXPressO, MXpressE_SAD, MXpressI, MXpressP..                                                                 |         | MXpressE
 | **Aimed resolution**    | optional  |  Resolution that will be used for the experiment - A default value of 2Å is taken if this parameter is not filled                                                                      |    1.8Å     |
 | **Required resolution**     | optional  |  If observed resolution is worse than this value some automatic workflows will not launch the data collection following the crystal analysis (e.g. MxpressE)                                                                      |      2.2Å   |
