@@ -24,15 +24,17 @@ CSV is a stardard format capable to be read for all different operating systems 
 
 | Value           |           | Description                                                             | Example |
 |-----------------|-----------|-------------------------------------------------------------------------|---------|
-| **parcelName**       | mandatory | identifier of the parcel                                                |         |
-| **containerName**   | mandatory | identifier of the container                                             |         |
-| **type**            | mandatory | Controlled list: Unipuck, Spinepuck                                     |         |
-| **position**        | mandatory | sample position within the container                                    |         |
+| **parcel name**       | mandatory | identifier of the parcel                                                |         |
+| **container name**   | mandatory | identifier of the container                                             |         |
+| **Container type**            | mandatory | Controlled list: Unipuck, Spinepuck                                     |         |
+| **Container position**        | mandatory | sample position within the container                                    |         |
 | **protein acronym**| mandatory | Acronym of the protein. It should exist in ISPyB. It is case sensitive. |         |
 | **sample acronym**  | mandatory | Name of the sample that should be unique within the shipment            |         |
-| Pin Barcode     | optional  |                                                                         |         |
-
-
+| Pin barcode     | optional  |                                                                         |         |
+| SPG & cell     | optional  |                                                                         |         |
+| Experiment Type     | optional  |   Controlled list:                                                                       |         |
+| Aimed resolution    | optional  |  Resolution that will be used for the experiment                                                                       |         |
+| Required resolution     | optional  |  If observed resolution is worse than this value some automatic worflows will not launch the data collection following the crystal analysis (e.g. MxpressE)                                                                      |         |
 ## Rules
 
 1. **Parcel name** can not be empty and has to be unique for this shipment
