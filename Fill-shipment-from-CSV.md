@@ -28,19 +28,19 @@ CSV is a stardard format capable to be read for all different operating systems 
 | **container name**   | mandatory | identifier of the container                                             |         |
 | **Container type**            | mandatory | Controlled list: Unipuck, SPINEpuck                                     |         |
 | **Container position**        | mandatory | sample position within the container                                    |         |
-| **protein acronym**| mandatory | Acronym of the protein. It should exist in ISPyB (coming from the sample sheet declared in SMIS). It is case sensitive. |         |
+| **protein acronym**| mandatory | Acronym of the protein. It should exist in ISPyB (coming from the sample sheet declared in the user portal). It is case sensitive. |         |
 | **sample acronym**  | mandatory | Name of the sample that should be unique within the shipment            |         |
-| **Pin barcode**     | optional  |                                                                         |         |
-| **SPG & cell**     | optional  |                                                                         |         |
-| **Experiment Type**     | optional  |   Controlled list:                                                                       |         |
-| **Aimed resolution**    | optional  |  Resolution that will be used for the experiment                                                                       |         |
+| **Pin barcode**     | optional  | Barcode identifier                                                                    |         |
+| **SPG & cell**     | optional  |    If present, used for strategy calculation and autoprocessing. If a SPG is suspected but no unit cell associated is known, the Forced SPG parameter is more adequate to use                                                                      |         |
+| **Experiment Type**     | optional  |   Controlled list: Default (no workflow), MXPressE, MXPressO, MXpressE_SAD, MXpressI, MXpressP..                                                                 |         |
+| **Aimed resolution**    | optional  |  Resolution that will be used for the experiment - A default value of 2Å is taken if this parameter is not filled                                                                      |         |
 | **Required resolution**     | optional  |  If observed resolution is worse than this value some automatic workflows will not launch the data collection following the crystal analysis (e.g. MxpressE)                                                                      |         |
-| **Beam diameter**    | optional  | Severeal workflows adapt the beam size to the volume of the sample found during the Xtal characterisation but it is possible to force it in some cases (e.g. MxpressO)                                                                     |         |
+| **Beam diameter**    | optional  | Several workflows adapt the beam size to the volume of the sample found during the Xtal characterisation but it is possible to force it in some cases (e.g. MxpressO)                                                                     |         |
 | **Number of positions**    | optional  |  if you expect several samples (N) on the same support you can ask to collect automatically a full dataset on each of the N positions requested and found in the initial 2D mesh scan of some workflows                                                                 |         |
 | **Aimed multiplicity**    | optional  |                                                                |         |
 | **Aimed completeness**    | optional  |                                                                |         |
 | **Radiation sensitivity**    | optional  |                                                                |         |
-| **Forced SPG**    | optional  |                                                                |         |
+| **Forced SPG**    | optional  |  If present, used for strategy calculation and autoprocessing and will overwrite the SPG described in the SPG & cell columns of the sample                                                             |         |
 | **SMILES**    | optional  |                                                                |         |
 | **Already observed resolution**    | optional  |  For user purpose only (not used in the pipelines)                                                              |         |
 | **Comments**    | optional  |    For user purpose                                                            |         |
