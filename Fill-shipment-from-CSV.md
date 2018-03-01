@@ -9,11 +9,11 @@ A CSV file is a plain text format mainly used to store tabular data. CSV means C
 Dewar1,CA288,SPINEpuck,1,ACRO,xtal101,HX562B6A,P121,87,55.8,112.6,90,90.4,90,MXpressE,1.8, 2.2,50,2,4,98,1, P222,Cn1cnc2n(C)c(=O)n(C)c(=O)c12,2.5, Best looking sample
 ```
 
-This line describes a sample located in a parcel called 'myParcelName' that contains one container called 'myContainer' which type is Unipuck.
+This line describes a sample located in a parcel called 'Dewar1' that contains one container called 'CA288' which type is SPINEpuck.
 
 If a column has no value then it is left empty. Example:
 ```
-myParcelName,myContainer,Unipuck,1,5HT3,sample1,,,,,,,,,,,,,,,,,
+Dewar1,CA288,SPINEpuck,1,ACRO,xtal101,,,,,,,,,,,,,,,,,
 ```
 
 ## Why a CSV file and not a Excel file?
