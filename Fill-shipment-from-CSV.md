@@ -24,13 +24,13 @@ CSV is a stardard format capable to be read for all different operating systems 
 
 | Value           |           | Description                                                             | Example |
 |-----------------|-----------|-------------------------------------------------------------------------|---------|
-| **parcel name**       | mandatory | identifier of the parcel                                                | Dewar1        |
-| **container name**   | mandatory | identifier of the container                                             |  CA288       |
-| **Container type**            | mandatory | Controlled list: Unipuck, SPINEpuck                                     |         | SPINEpuck
-| **Container position**        | mandatory | sample position within the container                                    |         | 1
+| **parcel name**       | mandatory | identifier of the parcel                                        | Dewar1    |
+| **container name**   | mandatory | identifier of the container                                      |  CA288    |
+| **Container type**            | mandatory | Controlled list: Unipuck, SPINEpuck                                     | SPINEpuck  | 
+| **Container position**        | mandatory | sample position within the container                   |       1   |
 | **protein acronym**| mandatory | Acronym of the protein. It should exist in ISPyB (coming from the sample sheet declared in the user portal). It is case sensitive. | ACRO         |
-| **sample acronym**  | mandatory | Name of the sample that should be unique within the shipment            |    xtal101     |
-| **Pin barcode**     | optional  | Barcode identifier                                                                    |         | HX562B6A
+| **sample acronym**  | mandatory | Name of the sample that should be unique within the shipment      | xtal101     |
+| **Pin barcode**     | optional  | Barcode identifier                                                                    |  HX562B6A  | 
 | **SPG & cell**     | optional  |    If present, used for strategy calculation and autoprocessing. If a SPG is suspected but no unit cell associated is known, the Forced SPG parameter is more adequate to use                                                                      |         | 
 | **Experiment Type**     | optional  |   Controlled list: Default (no workflow), MXPressE, MXPressO, MXpressE_SAD, MXpressI, MXpressP..                                                                 |         | MXpressE
 | **Aimed resolution**    | optional  |  Resolution that will be used for the experiment - A default value of 2Å is taken if this parameter is not filled                                                                      |    1.8Å     |
