@@ -34,7 +34,16 @@ CSV is a stardard format capable to be read for all different operating systems 
 | **SPG & cell**     | optional  |                                                                         |         |
 | **Experiment Type**     | optional  |   Controlled list:                                                                       |         |
 | **Aimed resolution**    | optional  |  Resolution that will be used for the experiment                                                                       |         |
-| **Required resolution**     | optional  |  If observed resolution is worse than this value some automatic worflows will not launch the data collection following the crystal analysis (e.g. MxpressE)                                                                      |         |
+| **Required resolution**     | optional  |  If observed resolution is worse than this value some automatic workflows will not launch the data collection following the crystal analysis (e.g. MxpressE)                                                                      |         |
+| **Beam diameter**    | optional  | Severeal workflows adapt the beam size to the volume of the sample found during the Xtal characterisation but it is possible to force it in some cases (e.g. MxpressO)                                                                     |         |
+| **Number of positions**    | optional  |  if you expect several samples (N) on the same support you can ask to collect automatically a full dataset on each of the N positions requested and found in the initial 2D mesh scan of some workflows                                                                 |         |
+| **Aimed multiplicity**    | optional  |                                                                |         |
+| **Aimed completeness**    | optional  |                                                                |         |
+| **Radiation sensitivity**    | optional  |                                                                |         |
+| **Forced SPG**    | optional  |                                                                |         |
+| **SMILES**    | optional  |                                                                |         |
+| **Already observed resolution**    | optional  |  For user purpose only (not used in the pipelines)                                                              |         |
+| **Comments**    | optional  |    For user purpose                                                            |         |
 ## Rules
 
 1. **Parcel name** can not be empty and has to be unique for this shipment
