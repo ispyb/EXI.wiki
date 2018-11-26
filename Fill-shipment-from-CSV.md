@@ -1,3 +1,4 @@
+
 # Import shipment from CSV data file
 
 EXI allows to fill in a shipment uploading a CSV file. Such file should contain information about the sample, container, parcel and diffraction plan. Some parameters are mandatory and others will be optional.
@@ -38,8 +39,7 @@ CSV is a stardard format capable to be read for all different operating systems 
 | **Beam diameter**    | optional  | Several workflows adapt the beam size to the volume of the sample found during the Xtal characterisation but it is possible to force it in some cases (e.g. MxpressO) - value in micronmeters. depending on the beamline aperture list, the closest aperture to this value will be set                                                                    |  50       |
 | **Number of positions**    | optional  |  if you expect several samples (N) on the same support you can ask to collect automatically a full dataset on each of the N positions requested and found in the initial 2D mesh scan of some workflows                                                                 |   3      |
 | **Aimed multiplicity**    | optional  |                                                                |  4       |
-| **Aimed completeness**    | optional  |                                                                |  98       |
-                                                     |      1   |
+| **Aimed completeness**    | optional  |                                                                |  98       |                                                     
 | **Forced SPG**    | optional  |  If present, used for strategy calculation and autoprocessing and will overwrite the SPG described in the SPG & cell columns of the sample                                                             | P222        |
 | **Radiation sensitivity**    | optional  |   BEST input in the case of highly radiation-sensitive crystals (0.5–2.0 - low to high sensitivity)        
 | **SMILES**    | optional  |                                                                |   Cn1cnc2n(C)c(=O)n(C)c(=O)c12      |
