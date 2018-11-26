@@ -39,10 +39,13 @@ CSV is a stardard format capable to be read for all different operating systems 
 | **Number of positions**    | optional  |  if you expect several samples (N) on the same support you can ask to collect automatically a full dataset on each of the N positions requested and found in the initial 2D mesh scan of some workflows                                                                 |   3      |
 | **Aimed multiplicity**    | optional  |                                                                |  4       |
 | **Aimed completeness**    | optional  |                                                                |  98       |
-| **Radiation sensitivity**    | optional  |   BEST input in the case of highly radiation-sensitive crystals (0.5–2.0 - low to high sensitivity)                                                             |      1   |
+                                                     |      1   |
 | **Forced SPG**    | optional  |  If present, used for strategy calculation and autoprocessing and will overwrite the SPG described in the SPG & cell columns of the sample                                                             | P222        |
+| **Radiation sensitivity**    | optional  |   BEST input in the case of highly radiation-sensitive crystals (0.5–2.0 - low to high sensitivity)        
 | **SMILES**    | optional  |                                                                |   Cn1cnc2n(C)c(=O)n(C)c(=O)c12      |
-| **Already observed resolution**    | optional  |  For user purpose only (not used in the pipelines)                                                              |         |
+| **Total Rotation Angle**    | optional  |                                                                |   
+| **Min. Osc. Angle**    | optional  |                                                                |   
+| **Observed resolution**    | optional  |  For user purpose only (not used in the pipelines)                                                              |         |
 | **Comments**    | optional  |    For user purpose                                                            |         |
 ## Rules
 
