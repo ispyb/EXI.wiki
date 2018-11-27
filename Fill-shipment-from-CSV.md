@@ -44,7 +44,7 @@ CSV is a stardard format capable to be read for all different operating systems 
 | **Radiation sensitivity**    | optional  |   BEST input in the case of highly radiation-sensitive crystals (0.5–2.0 - low to high sensitivity)        
 | **SMILES**    | optional  |                                                                |   Cn1cnc2n(C)c(=O)n(C)c(=O)c12      |
 | **Total Rotation Angle**    | optional  |                                                                |   
-| **Min. Osc. Angle**    | optional  |                                                                |   
+| **Min. Osc. Angle**    | optional  |  Used by the EDNA characterisation in the MXpress workflows. The calculated diffraction plan will not propose an oscillation angle smaller than this value                                                         |   
 | **Observed resolution**    | optional  |  For user purpose only (not used in the pipelines)                                                              |         |
 | **Comments**    | optional  |    For user purpose                                                            |         |
 ## Rules
